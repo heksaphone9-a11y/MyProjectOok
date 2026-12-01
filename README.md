@@ -1,0 +1,2 @@
+# MyProjectOok
+Android application MyProjectOok
